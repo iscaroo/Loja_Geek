@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Geek</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Loja Geek</h1>
+        <div class="cart">
+            Carrinho: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <h2>Produtos</h2>
+
+        <div class="info-carrinho">
+            <div class="carrinho-header">
+                <span>Meu Carrinho</span>
+            </div>
+
+            <div class="carrinho-dados">
+                <div class="item-info">
+                    <span>Itens</span>
+                    <strong id="cart-count">0</strong>
+                </div>
+
+                <div class="item-info">
+                    <span>Total</span>
+                    <strong>R$ <span id="cart-total">0.00</span></strong>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid">
+
+            <div class="card">
+                <img src="./img/mouse_geek.jpg" alt="Mouse Gamer">
+                <h3>Mouse Gamer</h3>
+                <p>R$ 99</p>
+
+                <button class="add-btn" data-price="99">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="99">
+                    Remover
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./img/teclado_geek.jpg" alt="Teclado Mecânico">
+                <h3>Teclado Mecânico</h3>
+                <p>R$ 199</p>
+
+                <button class="add-btn" data-price="199">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="199">
+                    Remover
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./img/fone_geek.jpg" alt="Fone RGB">
+                <h3>Fone RGB</h3>
+                <p>R$ 149</p>
+
+                <button class="add-btn" data-price="149">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="149">
+                    Remover
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./img/monitor_geek.jpg" alt="Monitor 27">
+                <h3>Monitor 27"</h3>
+                <p>R$ 899</p>
+
+                <button class="add-btn" data-price="899">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="899">
+                    Remover
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./img/mousepad_geek.webp" alt="Mousepad XXL">
+                <h3>Mousepad XXL</h3>
+                <p>R$ 59</p>
+
+                <button class="add-btn" data-price="59">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="59">
+                    Remover
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./img/webcam_geek.jpg" alt="Webcam HD">
+                <h3>Webcam HD</h3>
+                <p>R$ 129</p>
+
+                <button class="add-btn" data-price="129">
+                    Adicionar ao carrinho
+                </button>
+
+                <button class="remove-btn" data-price="129">
+                    Remover
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Loja Geek</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
